@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Ncane Glory 💖</title>
+  <!-- WhatsApp / Social Preview -->
+<meta property="og:title" content="Happy Birthday Ncane Glory 💖" />
+<meta property="og:description" content="A little website made with love, just for you ✨" />
+<meta property="og:image" content="https://YOUR-LIVE-LINK/images/preview.jpg" />
+<meta property="og:type" content="website" />
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Music -->
+  <audio id="bgMusic" loop>
+    <source src="music.mpeg" type="audio/mpeg">
+  </audio>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Happy Birthday<br><span>Ncane Glory</span> 🎉</h1>
+    <p>A day made just for you ✨</p>
+
+    <button onclick="playMusic()">Play Music 🎵</button>
+    <button class="soft" onclick="revealMessage()">Tap for Love 💝</button>
+  </section>
+
+  <!-- Message -->
+  <section id="message" class="card hidden">
+    <p>
+      Dear Ncane Glory 💕<br><br>
+      You are beautiful, kind and so deserving of everything good in life.
+      May this new year return all the love you give to the world 🌸
+    </p>
+  </section>
+
+  <!-- Wish Section -->
+  <section class="card">
+    <h2>A Birthday Wish ✍🏽</h2>
+    <p class="hint">Write a wish for yourself… the universe is listening ✨</p>
+    <textarea id="wishInput" placeholder="My wish is..."></textarea>
+    <button onclick="saveWish()">Save My Wish 💖</button>
+    <p id="wishSaved"></p>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <h2>Birthday Girl 💐</h2>
+    <p class="hint">Tap a photo for a surprise ✨</p>
+
+    <div class="photos">
+      <img src="images/pic1.jpeg" onclick="photoMessage(1)">
+      <img src="images/pic2.jpeg" onclick="photoMessage(2)">
+      <img src="images/pic3.jpeg" onclick="photoMessage(3)">
+      <img src="images/pic4.jpeg" onclick="photoMessage(4)">
+      <img src="images/pic5.jpeg" onclick="photoMessage(5)">
+      <img src="images/pic6.jpeg" onclick="photoMessage(6)">
+    </div>
+  </section>
+
+  <!-- Final Surprise -->
+  <section class="surprise">
+    <button onclick="balloons()">One Last Surprise 🎈</button>
+  </section>
+
+  <footer>
+    <p>Made with endless love by Mbali 💖<br>19 February</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

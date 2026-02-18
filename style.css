@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fff1f6, #f6e7ff);
+  color: #3b3b3b;
+  text-align: center;
+}
+
+.hero {
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+}
+
+.hero span {
+  color: #d63384;
+}
+
+button {
+  background: #d63384;
+  color: white;
+  border: none;
+  padding: 14px 26px;
+  margin: 10px;
+  border-radius: 30px;
+  font-size: 1rem;
+}
+
+button.soft {
+  background: #ff85b3;
+}
+
+.card {
+  background: white;
+  margin: 30px auto;
+  padding: 25px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.hidden {
+  display: none;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.gallery {
+  padding: 40px 20px;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.photos img {
+  width: 100%;
+  border-radius: 18px;
+  transition: transform 0.3s;
+}
+
+.photos img:active {
+  transform: scale(1.08);
+}
+
+footer {
+  padding: 30px 10px;
+  font-size: 0.85rem;
+}
+
+/* Balloons */
+.balloon {
+  position: fixed;
+  bottom: -60px;
+  font-size: 30px;
+  animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
